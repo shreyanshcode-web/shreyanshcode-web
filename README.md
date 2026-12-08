@@ -96,3 +96,8 @@ I build practical applications, experiments, and tools as I learn. Browse my rep
 <div align="center">
   <sub>Thanks for visiting — feel free to explore my repositories or start a conversation.</sub>
 </div>
+
+## Project files
+
+- [assets/profile-photo.png](assets/profile-photo.png)
+- [assets/profile-photo-circle.png](assets/profile-photo-circle.png)
